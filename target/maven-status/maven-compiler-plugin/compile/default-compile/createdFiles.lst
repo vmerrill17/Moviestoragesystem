@@ -1,0 +1,6 @@
+com\mycompany\moviestoragesystem\utils\DBConnection.class
+com\mycompany\moviestoragesystem\JakartaRestConfiguration.class
+dao\MovieDAO.class
+com\mycompany\moviestoragesystem\resources\JakartaEE10Resource.class
+models\Movie.class
+servlets\MovieServlet.class
